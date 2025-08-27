@@ -1,0 +1,209 @@
+[
+  {
+    "query": "What is LLUMO AI's core value proposition?",
+    "timestamp": "2025-08-27T17:49:49.573782",
+    "stages": [
+      {
+        "stage": "planning",
+        "timestamp": "2025-08-27T17:49:49.589513",
+        "details": {
+          "steps": [
+            {
+              "tool": "retriever",
+              "params": {
+                "query": "What is LLUMO AI's core value proposition?",
+                "k": 1
+              },
+              "reason": "General knowledge query"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:49:49.610244",
+        "details": {
+          "tool": "retriever",
+          "result": {
+            "status": "success",
+            "result": [
+              {
+                "title": "LLUMO AI \u2013 Core Value",
+                "text": "LLUMO AI is an evaluation-first reliability layer for LLM apps. It focuses on automated scoring, actionable insights, and cost savings via prompt compression\u2014helping teams ship trustworthy AI."
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "final_answer": "LLUMO AI is an evaluation-first reliability layer for LLM apps. It focuses on automated scoring, actionable insights, and cost savings via prompt compression\u2014helping teams ship trustworthy AI."
+  },
+  {
+    "query": "What does the LLUMO Debugger show that helps isolate failures?",
+    "timestamp": "2025-08-27T17:50:04.091714",
+    "stages": [
+      {
+        "stage": "planning",
+        "timestamp": "2025-08-27T17:50:04.091714",
+        "details": {
+          "steps": [
+            {
+              "tool": "retriever",
+              "params": {
+                "query": "What does the LLUMO Debugger show that helps isolate failures?",
+                "k": 1
+              },
+              "reason": "General knowledge query"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:50:04.115125",
+        "details": {
+          "tool": "retriever",
+          "result": {
+            "status": "success",
+            "result": [
+              {
+                "title": "LLUMO AI \u2013 Debugger",
+                "text": "LLUMO\u2019s Debugger shows run-level logs, stepwise tool traces, and a flow graph to isolate failure points such as tool selection errors or context mismatch."
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "final_answer": "LLUMO\u2019s Debugger shows run-level logs, stepwise tool traces, and a flow graph to isolate failure points such as tool selection errors or context mismatch."
+  },
+  {
+    "query": "What are the official working hours and overtime rules?",
+    "timestamp": "2025-08-27T17:50:15.746492",
+    "stages": [
+      {
+        "stage": "planning",
+        "timestamp": "2025-08-27T17:50:15.746492",
+        "details": {
+          "steps": [
+            {
+              "tool": "retriever",
+              "params": {
+                "query": "What are the official working hours and overtime rules?",
+                "k": 1
+              },
+              "reason": "Policy or procedure query"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:50:15.780029",
+        "details": {
+          "tool": "retriever",
+          "result": {
+            "status": "success",
+            "result": [
+              {
+                "title": "Company Policy \u2013 Working Hours",
+                "text": "Standard working hours are 10:00 to 18:30 IST, Monday to Friday. Flexible timings are allowed with manager approval."
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "final_answer": "Standard working hours are 10:00 to 18:30 IST, Monday to Friday. Flexible timings are allowed with manager approval."
+  },
+  {
+    "query": "How do reimbursements work and how long do they take after approval?",
+    "timestamp": "2025-08-27T17:50:28.640807",
+    "stages": [
+      {
+        "stage": "planning",
+        "timestamp": "2025-08-27T17:50:28.640807",
+        "details": {
+          "steps": [
+            {
+              "tool": "retriever",
+              "params": {
+                "query": "How do reimbursements work and how long do they take after approval?",
+                "k": 1
+              },
+              "reason": "Policy or procedure query"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:50:28.683043",
+        "details": {
+          "tool": "retriever",
+          "result": {
+            "status": "success",
+            "result": [
+              {
+                "title": "Finance FAQ \u2013 Reimbursements",
+                "text": "Submit reimbursements within 30 days. Keep original receipts. Typical settlement time is 7 business days after approval."
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "final_answer": "Submit reimbursements within 30 days. Keep original receipts. Typical settlement time is 7 business days after approval."
+  },
+  {
+    "query": "Compute: (125 * 6) - 50 and 15% of 640",
+    "timestamp": "2025-08-27T17:50:39.325908",
+    "stages": [
+      {
+        "stage": "planning",
+        "timestamp": "2025-08-27T17:50:39.325908",
+        "details": {
+          "steps": [
+            {
+              "tool": "calculator",
+              "params": {
+                "expression": "(125 * 6) - 50"
+              },
+              "reason": "Direct calculation"
+            },
+            {
+              "tool": "calculator",
+              "params": {
+                "expression": "(15 * 640) / 100"
+              },
+              "reason": "Percentage calculation"
+            }
+          ]
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:50:39.325908",
+        "details": {
+          "tool": "calculator",
+          "result": {
+            "status": "success",
+            "result": 700
+          }
+        }
+      },
+      {
+        "stage": "execution",
+        "timestamp": "2025-08-27T17:50:39.325908",
+        "details": {
+          "tool": "calculator",
+          "result": {
+            "status": "success",
+            "result": 96.0
+          }
+        }
+      }
+    ],
+    "final_answer": "First calculation: 700 | Second calculation: 96.0"
+  }
+]
